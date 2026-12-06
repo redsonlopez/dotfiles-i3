@@ -42,27 +42,26 @@ export PATH="$HOME/.local/bin:$PATH"
 ##
 # Node
 ##
-#
-#FNM_PATH="/home/red/.local/share/fnm"
-#if [ -d "$FNM_PATH" ]; then
-#  export PATH="$FNM_PATH:$PATH"
-#  eval "`fnm env`"
-#fi
-#
-#alias npm='pnpm'
-#alias npx='pnpm dlx'
-#
+
+FNM_PATH="/home/red/.local/share/fnm"
+if [ -d "$FNM_PATH" ]; then
+  export PATH="$FNM_PATH:$PATH"
+  eval "$(fnm env --shell bash)"
+fi
+
+alias npm='pnpm'
+alias npx='pnpm dlx'
+
 # Ativar e mostrar automaticamente a versão do Node ao entrar em uma pasta com .nvmrc
-#eval "$(fnm env --use-on-cd)"
-#
-#cd() {
-#  builtin cd "$@" || return
-#  if [ -f .nvmrc ]; then
-#    fnm use > /dev/null
-#    echo "→ Node version: $(node -v)"
-#  fi
-#}
-#
+eval "$(fnm env --use-on-cd)"
+
+cd() {
+  builtin cd "$@" || return
+  if [ -f .nvmrc ]; then
+    fnm use > /dev/null
+    echo "→ Node version: $(node -v)"
+  fi
+}
 
 ##
 # Python
