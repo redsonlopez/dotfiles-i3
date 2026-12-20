@@ -4,7 +4,7 @@ local o = vim.opt
 o.clipboard = { "unnamed", "unnamedplus" }
 
 -- Colors on any terminal
-o.termguicolors = true
+o.termguicolors = false
 
 -- Tabline (Tittle)
 o.showtabline = 2

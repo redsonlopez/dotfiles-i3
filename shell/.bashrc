@@ -63,12 +63,3 @@ cd() {
   fi
 }
 
-##
-# Python
-##
-#export PYENV_ROOT="$HOME/.pyenv"
-#[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
-#eval "$(pyenv init - bash)"
-#
-#. "$HOME/.local/bin/env"
-
