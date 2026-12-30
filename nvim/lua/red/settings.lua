@@ -36,7 +36,7 @@ vim.api.nvim_create_autocmd("FileType", {
 
 -- Number + Fold
 o.number = true
-o.relativenumber = true
+o.relativenumber = false
 o.cursorline = true
 o.numberwidth = 4
 o.foldcolumn = "2"
