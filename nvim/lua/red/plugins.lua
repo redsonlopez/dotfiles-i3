@@ -14,7 +14,8 @@ vim.opt.rtp:prepend(lazypath)
 require("lazy").setup({
   { 
     "nvim-treesitter/nvim-treesitter",
-    build = { ":TSUpdate" },
+	branch = "master",
+	build = ":TSUpdate",
   },
   {
     "nvim-tree/nvim-tree.lua",
@@ -50,15 +51,29 @@ require("lazy").setup({
   ---------------------------------------------------------
   -- Formatação de Código (Auto-format ao salvar)
   ---------------------------------------------------------
+
+  {
+    "WhoIsSethDaniel/mason-tool-installer.nvim",
+    dependencies = {
+      "williamboman/mason.nvim",
+    },
+    opts = {
+      ensure_installed = {
+        "php-cs-fixer",
+      },
+    },
+  },
+
   {
     "stevearc/conform.nvim",
     opts = {
       formatters_by_ft = {
         -- Usa o ruff para organizar imports e formatar o código Python
         python = { "ruff_organize_imports", "ruff_format" },
+        php = { "php_cs_fixer" },
       },
       format_on_save = {
-        timeout_ms = 500,
+        timeout_ms = 2000,
         lsp_fallback = true,
       },
     },
