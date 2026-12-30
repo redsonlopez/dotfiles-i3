@@ -8,7 +8,7 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias tree='tree -C --dirsfirst'
-alias treedev='tree -a -I ".git|.venv|*.egg-info|.ipynb_checkpoints|__pycache__|.pytest_cache|node_modules"'
+alias treedev='tree -a -I ".git|.venv|*.egg-info|.ipynb_checkpoints|__pycache__|.pytest_cache|node_modules|vendor"'
 
 # remove duplicate entries from history
 export HISTCONTROL=ignoreboth
@@ -62,4 +62,10 @@ cd() {
     echo "→ Node version: $(node -v)"
   fi
 }
+
+##
+# PHP
+##
+
+eval "$(~/.local/bin/mise activate bash)"
 

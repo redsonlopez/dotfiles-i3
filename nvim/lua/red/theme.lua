@@ -7,7 +7,7 @@ vim.cmd.colorscheme("unokai")
 local base_bg         = "#222222" -- Main Background
 local base_bg_light   = "#2e2e2e" -- Cursor Line
 local base_bg_popup   = "#333333" -- Popup / Pmenu
-local fg_muted        = "#888888" -- Secondary Text
+local fg_muted        = "#bbbbbb" -- Secondary Text
 local fg_dim          = "#545454" -- Line Number
 local fg_separator    = "#777777" -- Borders and Separators
 local accent          = "#56b6c2" -- Selected Tab

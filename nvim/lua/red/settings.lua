@@ -4,7 +4,7 @@ local o = vim.opt
 o.clipboard = { "unnamed", "unnamedplus" }
 
 -- Colors on any terminal
-o.termguicolors = false
+o.termguicolors = true
 
 -- Tabline (Tittle)
 o.showtabline = 2
@@ -23,7 +23,7 @@ o.softtabstop = 2
 --o.listchars = "tab:»·,trail:·"
 
 -- Number + Fold
-o.number = true
+o.number = false
 o.relativenumber = true
 o.cursorline = true
 o.numberwidth = 4
